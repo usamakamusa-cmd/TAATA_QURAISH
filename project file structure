@@ -1,0 +1,29 @@
+taata-quraish/
+├── config.php
+├── index.php
+├── login.php
+├── logout.php
+├── dashboard.php
+├── products.php
+├── stock.php
+├── sales.php
+├── expenses.php
+├── reports.php
+├── financial_years.php
+├── api/
+│   ├── get_dashboard_data.php
+│   ├── get_products.php
+│   ├── add_product.php
+│   ├── add_sale.php
+│   ├── get_sales.php
+│   ├── add_expense.php
+│   └── get_reports.php
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── charts.js
+│   │   └── utils.js
+│   └── images/
+│       └── logo.png
